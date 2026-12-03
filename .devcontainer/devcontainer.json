@@ -1,0 +1,14 @@
+{
+  "name": "SystemVerilog + UVM (Verilator)",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "postCreateCommand": "verilator --version",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "mshr-h.veriloghdl"
+      ]
+    }
+  }
+}
